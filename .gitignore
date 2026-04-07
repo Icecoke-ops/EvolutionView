@@ -1,0 +1,29 @@
+## --- Visual Studio 临时文件与文件夹 ---
+.vs/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+
+## --- NuGet 软件包 ---
+packages/
+*.nuget.props
+*.nuget.targets
+
+## --- 编译生成的产物 ---
+*.exe
+*.dll
+*.pdb
+*.cache
+*.log
+
+## --- 其它本地配置文件 ---
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## --- 临时文件 ---
+*.tmp
